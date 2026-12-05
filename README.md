@@ -15,19 +15,19 @@ None of these packages contain game data. Ports that need the original game ask 
 | [gt4-revisited-git](gt4-revisited-git) | latest commit | Gran Turismo 4 reimplementation, built from the latest Git commit | [matt-pulsipher/GT4-revisited](https://github.com/matt-pulsipher/GT4-revisited) | No (AUR only) |
 | [jsrf-launcher-bin](jsrf-launcher-bin) | 1:v3k-1 | Launcher for the native recompilation of Jet Set Radio Future (Xbox) | [Miggas/JSRF-Recomp](https://github.com/Miggas/JSRF-Recomp) | Yes |
 | [ngbrecomp-bin](ngbrecomp-bin) | 1.1.0-1 | Ninja Gaiden Black Recompiled, packaged from the official Linux AppImage | [gamboozino/ngbrecomp](https://github.com/gamboozino/ngbrecomp) | Yes |
-| [nhl-hitz-pro-bin](nhl-hitz-pro-bin) | 1.1.2-1 | Native Linux recompilation of NHL Hitz Pro for the original Xbox | [dalves408/nhlhitzpro-recomp](https://github.com/dalves408/nhlhitzpro-recomp) | No (AUR only) |
+| [nhl-hitz-pro-bin](nhl-hitz-pro-bin) | 1.1.2-1 | Native Linux recompilation of NHL Hitz Pro for the original Xbox | [dalves408/nhlhitzpro-recomp](https://github.com/dalves408/nhlhitzpro-recomp) | Yes |
 | [opencmr2-git](opencmr2-git) | latest commit | Open-source native Linux port of Colin McRae Rally 2.0 | [pablocpas/OpenCMR2](https://github.com/pablocpas/OpenCMR2) | No (AUR only) |
 | [overbright-bin](overbright-bin) | 0.8.0-1 | Native reimplementation of Need for Speed: Underground 2 in Rust and wgpu (needs the original PC game files) | [j0braun/overbright](https://github.com/j0braun/overbright) | Yes |
 | [project-avalanche-bin](project-avalanche-bin) | 0.4.2-1 | Native Linux port of SSX (2012) | [MnkyArts/ProjectAvalanche](https://github.com/MnkyArts/ProjectAvalanche) | Yes |
-| [r4ge-bin](r4ge-bin) | 1.0.0-3 | Godot reimplementation of Ridge Racer Type 4 using data from your own US disc image | [snake_p/r4ge](https://gitlab.com/snake_p/r4ge) | No (AUR only) |
+| [r4ge-bin](r4ge-bin) | 1.0.0-3 | Godot reimplementation of Ridge Racer Type 4 using data from your own US disc image | [snake_p/r4ge](https://gitlab.com/snake_p/r4ge) | Yes |
 | [re-amped2](re-amped2) | 0.6.3-1 | Installer for RE-Amped2, a native PC port of Amped 2 | [Nico-D-eu/RE-Amped2](https://github.com/Nico-D-eu/RE-Amped2) | Yes |
-| [ridge-racer-type-4-pc-bin](ridge-racer-type-4-pc-bin) | 0.4.1-1 | Native PC port of Ridge Racer Type 4 (upstream binary) | [khasinski/ridge-racer-type-4-pc](https://github.com/khasinski/ridge-racer-type-4-pc) | No (AUR only) |
-| [sbx-pc-bin](sbx-pc-bin) | 0.6.1-2 | Shutoko Battle X PC port (upstream Linux Vulkan build) | [ludusregard/SBX-PC](https://github.com/ludusregard/SBX-PC) | No (AUR only) |
-| [takedawn-bin](takedawn-bin) | 0.3.1-1 | Native port of Burnout 3: Takedown for the original Xbox (needs your own disc) | [xenophobentx/takedawn](https://github.com/xenophobentx/takedawn) | No (AUR only) |
+| [ridge-racer-type-4-pc-bin](ridge-racer-type-4-pc-bin) | 0.4.1-1 | Native PC port of Ridge Racer Type 4 (upstream binary) | [khasinski/ridge-racer-type-4-pc](https://github.com/khasinski/ridge-racer-type-4-pc) | Yes |
+| [sbx-pc-bin](sbx-pc-bin) | 0.6.1-2 | Shutoko Battle X PC port (upstream Linux Vulkan build) | [ludusregard/SBX-PC](https://github.com/ludusregard/SBX-PC) | Yes |
+| [takedawn-bin](takedawn-bin) | 0.3.1-1 | Native port of Burnout 3: Takedown for the original Xbox (needs your own disc) | [xenophobentx/takedawn](https://github.com/xenophobentx/takedawn) | Yes |
 | [thps2x-recompiled-bin](thps2x-recompiled-bin) | 2.0.2-2 | Native static recompilation and launcher for Tony Hawk's Pro Skater 2X (Xbox, USA) | [almost-drowned-rat/THPS2X-Recompiled](https://github.com/almost-drowned-rat/THPS2X-Recompiled) | Yes |
 | [windwakerhd-bin](windwakerhd-bin) | 0.5.3-2 | Native PC port of The Legend of Zelda: The Wind Waker HD (needs your own game dump) | [ZeldaWWHDRecomp/ZeldaWWHDRecomp](https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp) | Yes |
 
-Packages marked "AUR only" are either `-git` packages, which build from the latest upstream commit, or packages whose upstream license doesn't clearly allow redistributing the built files.
+Packages marked "AUR only" are `-git` packages, which build from the latest upstream commit, so there is no fixed release to host.
 
 The `-bin` packages repackage official upstream releases; the `-git` packages build from source.
 
