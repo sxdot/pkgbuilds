@@ -58,16 +58,11 @@ The packages marked "Yes" above are available prebuilt and signed from **https:/
 Import the repository's signing key and locally sign it (run once per machine):
 
 ```bash
-sudo pacman-key --recv-keys KEY_FINGERPRINT
-sudo pacman-key --lsign-key KEY_FINGERPRINT
-```
-
-If the keyserver can't find it, import it from the repository instead:
-
-```bash
 curl -s https://n0yd.chickenkiller.com/n0yd.asc | sudo pacman-key --add -
-sudo pacman-key --lsign-key KEY_FINGERPRINT
+sudo pacman-key --lsign-key 9BBE088B5E3FCF8C0303A6F9C235DB1E2D2951AE
 ```
+
+Check that the fingerprint shown by `pacman-key --finger 9BBE088B5E3FCF8C0303A6F9C235DB1E2D2951AE` matches the one above.
 
 ### 2. Add the repository
 
