@@ -21,7 +21,6 @@ None of these packages contain game data. Ports that need the original game ask 
 | [project-avalanche-bin](project-avalanche-bin) | 0.4.2-1 | Native Linux port of SSX (2012) | [MnkyArts/ProjectAvalanche](https://github.com/MnkyArts/ProjectAvalanche) | Yes |
 | [r4ge-bin](r4ge-bin) | 1.0.0-3 | Godot reimplementation of Ridge Racer Type 4 using data from your own US disc image | [snake_p/r4ge](https://gitlab.com/snake_p/r4ge) | Yes |
 | [re-amped2](re-amped2) | 0.6.3-1 | Installer for RE-Amped2, a native PC port of Amped 2 | [Nico-D-eu/RE-Amped2](https://github.com/Nico-D-eu/RE-Amped2) | Yes |
-| [ridge-racer-type-4-pc-bin](ridge-racer-type-4-pc-bin) | 0.4.1-1 | Native PC port of Ridge Racer Type 4 (upstream binary) | [khasinski/ridge-racer-type-4-pc](https://github.com/khasinski/ridge-racer-type-4-pc) | Yes |
 | [sbx-pc-bin](sbx-pc-bin) | 0.6.1-2 | Shutoko Battle X PC port (upstream Linux Vulkan build) | [ludusregard/SBX-PC](https://github.com/ludusregard/SBX-PC) | Yes |
 | [takedawn-bin](takedawn-bin) | 0.3.1-1 | Native port of Burnout 3: Takedown for the original Xbox (needs your own disc) | [xenophobentx/takedawn](https://github.com/xenophobentx/takedawn) | Yes |
 | [thps2x-recompiled-bin](thps2x-recompiled-bin) | 2.0.2-2 | Native static recompilation and launcher for Tony Hawk's Pro Skater 2X (Xbox, USA) | [almost-drowned-rat/THPS2X-Recompiled](https://github.com/almost-drowned-rat/THPS2X-Recompiled) | Yes |
