@@ -55,14 +55,21 @@ The packages marked "Yes" above are available prebuilt and signed from **https:/
 
 ### 1. Trust the signing key
 
-Import the repository's signing key and locally sign it (run once per machine):
+Import the repository's signing key from keys.openpgp.org and locally sign it (run once per machine):
+
+```bash
+sudo pacman-key --keyserver hkps://keys.openpgp.org --recv-keys 9BBE088B5E3FCF8C0303A6F9C235DB1E2D2951AE
+sudo pacman-key --lsign-key 9BBE088B5E3FCF8C0303A6F9C235DB1E2D2951AE
+```
+
+If the keyserver can't be reached, import the same key from the repository server instead:
 
 ```bash
 curl -s https://n0yd.chickenkiller.com/n0yd.asc | sudo pacman-key --add -
 sudo pacman-key --lsign-key 9BBE088B5E3FCF8C0303A6F9C235DB1E2D2951AE
 ```
 
-Check that the fingerprint shown by `pacman-key --finger 9BBE088B5E3FCF8C0303A6F9C235DB1E2D2951AE` matches the one above.
+Either way, check that `pacman-key --finger 9BBE088B5E3FCF8C0303A6F9C235DB1E2D2951AE` shows that exact fingerprint.
 
 ### 2. Add the repository
 
