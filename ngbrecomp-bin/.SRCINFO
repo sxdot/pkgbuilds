@@ -1,0 +1,35 @@
+pkgbase = ngbrecomp-bin
+	pkgdesc = Ninja Gaiden Black Recompiled, packaged from the official Linux AppImage
+	pkgver = 1.1.0
+	pkgrel = 1
+	url = https://github.com/gamboozino/ngbrecomp
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = squashfs-tools
+	depends = dbus
+	depends = fontconfig
+	depends = freetype2
+	depends = fuse2
+	depends = gcc-libs
+	depends = glibc
+	depends = harfbuzz
+	depends = libarchive
+	depends = libbsd
+	depends = libglvnd
+	depends = libx11
+	depends = libxcb
+	depends = md4c
+	depends = vulkan-driver
+	depends = vulkan-icd-loader
+	depends = wayland
+	depends = zlib
+	depends = zstd
+	provides = ngbrecomp=1.1.0
+	conflicts = ngbrecomp
+	noextract = ngbrecomp-1.1.0.AppImage
+	options = !strip
+	options = !debug
+	source = ngbrecomp-1.1.0.AppImage::https://github.com/gamboozino/ngbrecomp/releases/download/v1.1.0/NinjaGaidenBlack-x86_64.AppImage
+	sha256sums = 955d47974bab7fe0220fb05470858915df67e884cf5a5074a6f7cdbde6994baf
+
+pkgname = ngbrecomp-bin
