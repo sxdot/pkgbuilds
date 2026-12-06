@@ -10,6 +10,7 @@ None of these packages contain game data. Ports that need the original game ask 
 |---|---|---|---|---|
 | [decomp-buddy](decomp-buddy) | 0.38.0-1 | Sets up the PC build of a decomp/recomp repo so you only drop in your game (built from source, uses system Electron) | [TanookiStudios/decomp-buddy](https://github.com/TanookiStudios/decomp-buddy) | Yes |
 | [gt-mod-manager-bin](gt-mod-manager-bin) | 0.3.0-1 | Desktop mod manager for GT3 Revisited and GT4 Revisited: browse, install and update mods, and install GT4 Revisited car packs into GT3 Revisited | [sxdot/GT-Mod-Manager](https://github.com/sxdot/GT-Mod-Manager) | Yes |
+| [gt-mod-manager-bin](gt-mod-manager-bin) | 1.0rc1-1 | Desktop mod manager for GT3 Revisited and GT4 Revisited, packaged from the official Linux AppImage | [sxdot/GT-Mod-Manager](https://github.com/sxdot/GT-Mod-Manager) | Yes |
 | [gt3-revisited-bin](gt3-revisited-bin) | 0.9.4-1 | Open reimplementation of the Gran Turismo 3 A-Spec engine | [matt-pulsipher/GT3-revisited](https://github.com/matt-pulsipher/GT3-revisited) | Yes |
 | [gt3-revisited-git](gt3-revisited-git) | latest commit | Gran Turismo 3 A-Spec reimplementation, built from the latest Git commit | [matt-pulsipher/GT3-revisited](https://github.com/matt-pulsipher/GT3-revisited) | No (AUR only) |
 | [gt4-revisited-bin](gt4-revisited-bin) | 0.1.5-1 | Native reimplementation of Gran Turismo 4 using your own disc image | [matt-pulsipher/GT4-revisited](https://github.com/matt-pulsipher/GT4-revisited) | Yes |
