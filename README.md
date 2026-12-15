@@ -85,8 +85,7 @@ Server = https://n0yd.chickenkiller.com/$arch
 ### 3. Install
 
 ```bash
-sudo pacman -Sy
-sudo pacman -S windwakerhd-bin
+sudo pacman -Syu windwakerhd-bin
 ```
 
 From then on, `sudo pacman -Syu` keeps them up to date along with the rest of your system. To see everything the repository offers:
