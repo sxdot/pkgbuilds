@@ -11,23 +11,23 @@ None of these packages contain game data. Ports that need the original game ask 
 | [crazy-diamond-bin](crazy-diamond-bin) | 1.3.4-1 | Native download manager with video, torrents and queues (a Slint/Qt fork of Prism, no web view) | [sxdot/crazy-diamond](https://github.com/sxdot/crazy-diamond) | Yes |
 | [decomp-buddy](decomp-buddy) | 0.38.0-1 | Sets up the PC build of a decomp/recomp repo so you only drop in your game (built from source, uses system Electron) | [TanookiStudios/decomp-buddy](https://github.com/TanookiStudios/decomp-buddy) | Yes |
 | [gt-mod-manager-bin](gt-mod-manager-bin) | 1.7.0-1 | Desktop mod manager for GT3 Revisited and GT4 Revisited, packaged from the official Linux AppImage | [sxdot/GT-Mod-Manager](https://github.com/sxdot/GT-Mod-Manager) | Yes |
-| [gt3-revisited-bin](gt3-revisited-bin) | 0.9.4-1 | Open reimplementation of the Gran Turismo 3 A-Spec engine | [matt-pulsipher/GT3-revisited](https://github.com/matt-pulsipher/GT3-revisited) | Yes |
+| [gt3-revisited-bin](gt3-revisited-bin) | 0.9.7-1 | Open reimplementation of the Gran Turismo 3 A-Spec engine | [matt-pulsipher/GT3-revisited](https://github.com/matt-pulsipher/GT3-revisited) | Yes |
 | [gt3-revisited-git](gt3-revisited-git) | latest commit | Gran Turismo 3 A-Spec reimplementation, built from the latest Git commit | [matt-pulsipher/GT3-revisited](https://github.com/matt-pulsipher/GT3-revisited) | No (AUR only) |
-| [gt4-revisited-bin](gt4-revisited-bin) | 0.2.0-1 | Native reimplementation of Gran Turismo 4 using your own disc image | [matt-pulsipher/GT4-revisited](https://github.com/matt-pulsipher/GT4-revisited) | Yes |
+| [gt4-revisited-bin](gt4-revisited-bin) | 0.2.2-1 | Native reimplementation of Gran Turismo 4 using your own disc image | [matt-pulsipher/GT4-revisited](https://github.com/matt-pulsipher/GT4-revisited) | Yes |
 | [gt4-revisited-git](gt4-revisited-git) | latest commit | Gran Turismo 4 reimplementation, built from the latest Git commit | [matt-pulsipher/GT4-revisited](https://github.com/matt-pulsipher/GT4-revisited) | No (AUR only) |
-| [gt4-specii-revisited-bin](gt4-specii-revisited-bin) | 1.0.0rc1-1 | Native reimplementation of Gran Turismo 4 with Spec II mod support, using your own disc image | [sxdot/GT4-SpecII-Revisited](https://github.com/sxdot/GT4-SpecII-Revisited) | Yes |
+| [gt4-specii-revisited-bin](gt4-specii-revisited-bin) | 1.0.0rc2-1 | Native reimplementation of Gran Turismo 4 with Spec II mod support, using your own disc image | [sxdot/GT4-SpecII-Revisited](https://github.com/sxdot/GT4-SpecII-Revisited) | Yes |
 | [jsrf-launcher-bin](jsrf-launcher-bin) | 1:v3k-1 | Launcher for the native recompilation of Jet Set Radio Future (Xbox) | [Miggas/JSRF-Recomp](https://github.com/Miggas/JSRF-Recomp) | Yes |
-| [ngbrecomp-bin](ngbrecomp-bin) | 1.1.0-1 | Ninja Gaiden Black Recompiled, packaged from the official Linux AppImage | [gamboozino/ngbrecomp](https://github.com/gamboozino/ngbrecomp) | Yes |
-| [nhl-hitz-pro-bin](nhl-hitz-pro-bin) | 1.1.2-1 | Native Linux recompilation of NHL Hitz Pro for the original Xbox | [dalves408/nhlhitzpro-recomp](https://github.com/dalves408/nhlhitzpro-recomp) | Yes |
+| [ngbrecomp-bin](ngbrecomp-bin) | 1.2.4-1 | Ninja Gaiden Black Recompiled, packaged from the official Linux AppImage | [gamboozino/ngbrecomp](https://github.com/gamboozino/ngbrecomp) | Yes |
+| [nhl-hitz-pro-bin](nhl-hitz-pro-bin) | 1.1.6-1 | Native Linux recompilation of NHL Hitz Pro for the original Xbox | [dalves408/nhlhitzpro-recomp](https://github.com/dalves408/nhlhitzpro-recomp) | Yes |
 | [opencmr2-git](opencmr2-git) | latest commit | Open-source native Linux port of Colin McRae Rally 2.0 | [pablocpas/OpenCMR2](https://github.com/pablocpas/OpenCMR2) | No (AUR only) |
-| [overbright-bin](overbright-bin) | 0.8.0-1 | Native reimplementation of Need for Speed: Underground 2 in Rust and wgpu (needs the original PC game files) | [j0braun/overbright](https://github.com/j0braun/overbright) | Yes |
-| [project-avalanche-bin](project-avalanche-bin) | 0.4.2-1 | Native Linux port of SSX (2012) | [MnkyArts/ProjectAvalanche](https://github.com/MnkyArts/ProjectAvalanche) | Yes |
-| [r4ge-bin](r4ge-bin) | 1.0.0-3 | Godot reimplementation of Ridge Racer Type 4 using data from your own US disc image | [snake_p/r4ge](https://gitlab.com/snake_p/r4ge) | Yes |
-| [re-amped2](re-amped2) | 0.6.3-1 | Installer for RE-Amped2, a native PC port of Amped 2 | [Nico-D-eu/RE-Amped2](https://github.com/Nico-D-eu/RE-Amped2) | Yes |
+| [overbright-bin](overbright-bin) | 0.17.0-1 | Native reimplementation of Need for Speed: Underground 2 in Rust and wgpu (needs the original PC game files) | [j0braun/overbright](https://github.com/j0braun/overbright) | Yes |
+| [project-avalanche-bin](project-avalanche-bin) | 0.4.4-2 | Native Linux port of SSX (2012) | [MnkyArts/ProjectAvalanche](https://github.com/MnkyArts/ProjectAvalanche) | Yes |
+| [r4ge-bin](r4ge-bin) | 1.0.4-1 | Godot reimplementation of Ridge Racer Type 4 using data from your own US disc image | [snake_p/r4ge](https://gitlab.com/snake_p/r4ge) | Yes |
+| [re-amped2](re-amped2) | 0.6.4-1 | Installer for RE-Amped2, a native PC port of Amped 2 | [Nico-D-eu/RE-Amped2](https://github.com/Nico-D-eu/RE-Amped2) | Yes |
 | [sbx-pc-bin](sbx-pc-bin) | 0.6.1-2 | Shutoko Battle X PC port (upstream Linux Vulkan build) | [ludusregard/SBX-PC](https://github.com/ludusregard/SBX-PC) | Yes |
 | [takedawn-bin](takedawn-bin) | 0.3.1-1 | Native port of Burnout 3: Takedown for the original Xbox (needs your own disc) | [xenophobentx/takedawn](https://github.com/xenophobentx/takedawn) | Yes |
 | [thps2x-recompiled-bin](thps2x-recompiled-bin) | 2.0.2-2 | Native static recompilation and launcher for Tony Hawk's Pro Skater 2X (Xbox, USA) | [almost-drowned-rat/THPS2X-Recompiled](https://github.com/almost-drowned-rat/THPS2X-Recompiled) | Yes |
-| [windwakerhd-bin](windwakerhd-bin) | 0.5.3-2 | Native PC port of The Legend of Zelda: The Wind Waker HD (needs your own game dump) | [ZeldaWWHDRecomp/ZeldaWWHDRecomp](https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp) | Yes |
+| [windwakerhd-bin](windwakerhd-bin) | 0.6.2-1 | Native PC port of The Legend of Zelda: The Wind Waker HD (needs your own game dump) | [ZeldaWWHDRecomp/ZeldaWWHDRecomp](https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp) | Yes |
 
 Packages marked "AUR only" are `-git` packages, which build from the latest upstream commit, so there is no fixed release to host.
 
