@@ -8,7 +8,7 @@ None of these packages contain game data. Ports that need the original game ask 
 
 | Package | Version | Description | Upstream | In repo |
 |---|---|---|---|---|
-| [crazy-diamond-bin](crazy-diamond-bin) | 1.4.0-1 | Native download manager with video, torrents and queues (a Slint/Qt fork of Prism, no web view) | [sxdot/crazy-diamond](https://github.com/sxdot/crazy-diamond) | Yes |
+| [crazy-diamond-bin](crazy-diamond-bin) | 1.5.0-1 | Native download manager with video, torrents and queues (a Slint/Qt fork of Prism, no web view) | [sxdot/crazy-diamond](https://github.com/sxdot/crazy-diamond) | Yes |
 | [decomp-buddy](decomp-buddy) | 0.38.0-1 | Sets up the PC build of a decomp/recomp repo so you only drop in your game (built from source, uses system Electron) | [TanookiStudios/decomp-buddy](https://github.com/TanookiStudios/decomp-buddy) | Yes |
 | [gt-mod-manager-bin](gt-mod-manager-bin) | 1.8.0-1 | Desktop mod manager for GT3 Revisited and GT4 Revisited, packaged from the official Linux AppImage | [sxdot/GT-Mod-Manager](https://github.com/sxdot/GT-Mod-Manager) | Yes |
 | [gt3-revisited-bin](gt3-revisited-bin) | 0.10.0-1 | Open reimplementation of the Gran Turismo 3 A-Spec engine | [matt-pulsipher/GT3-revisited](https://github.com/matt-pulsipher/GT3-revisited) | Yes |
